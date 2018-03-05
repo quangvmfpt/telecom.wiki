@@ -21,5 +21,7 @@ Nhanh tay gọi ngay hotline : **0981.979.682** để được tư vấn các g�
 ![](http://capquangfpt.pro/goi-cuoc/bao-gia-combo-fpt.png)
 
 Chú ý : các báo giá trên chưa gồm 10% VAT 
+
 Mọi thông tin khuyến mãi FPT xin mời quý khách liên hệ với chúng tôi : **0981.979.682** 
+
 Chúng tôi xin sẵn sàng phục vụ khách hàng 24/7 
