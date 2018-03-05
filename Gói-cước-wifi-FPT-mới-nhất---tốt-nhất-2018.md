@@ -4,7 +4,7 @@
 
 Lần đầu tiên quý khách sẽ được trải nghiệm đường truyền wifi cáp quang tốc độ cao của FPT Telecom, với thiết bị modem wifi thế hệ mới nhất phát sóng trên 2 băng tần 2.4Ghz và 5.0Ghz đem đến những trải nghiệm tuyệt vời về tốc độ trong quá trình sử dụng wifi hàng ngày. 
 
-Với cước phí trọn gói hàng tháng vô cùng rẻ, chỉ gần 200k/tháng là quý khách đã có thể sở hữu ngay gói wifi FPT tốc độ cao lên đến 22Mbps. 
+Với cước phí trọn gói hàng tháng vô cùng rẻ, chỉ gần 200k/tháng là quý khách đã có thể sở hữu ngay gói [wifi FPT](http://capquangfpt.pro/Lap-Mang-Wifi-FPT.html) tốc độ cao lên đến 22Mbps. 
 
 Ưu đã đặc biệt dành cho khách hàng tham gia chương trình trả trước 6 tháng hoặc 1 năm khi đăng ký wifi FPT : miễn phí lắp đặt và tặng ngay tháng cước. 
 
