@@ -25,6 +25,7 @@ Ngoài ra, nhờ hỗ trợ tính năng WPS, bạn có thể dễ dàng kết n�
 Tiếp theo là một đại diện đến từ TP-Link, nhưng ở tầng lớp cao cấp hơn với giá dao động từ 1-2 triệu đồng. Acher C7 với khả năng hỗ trợ wifi là chuẩn AC 802.11 với tốc độ truyền tải nhanh gấp 3 lần so với chuẩn N. Tốc độ truyền không dây của thiết bị đạt 1,3Gbps thông qua bằng tần 5GHz ( băng tần 5Ghz có tốc độ cao hơn 2.4Ghz và vùng phủ ngắn hơn, được tích hợp trên các thiết bị di động đời mới như iphone 6 trở lên, Samsung s7 trở lên ) đem đến cho người dùng tín hiệu Internet tốc độ cao hơn, ổn định hơn.
 
 TP-Link Archer C7 còn được thiết kế với 1 cổng WAN Gigabit và 4 cổng LAN Gigabit cho phép truyền tải tốc độ nhanh gấp 4 lần so với chuẩn Ethernet. Bên cạnh đó TP-Link Archer C7 còn có 2 cổng USB hỗ trợ việc chia sẻ, truyền tải những dữ liệu tốc độ cao lên trên hệ thống máy chủ FTP. Đặc biệt thiết bị này còn có khả năng tự vá những lỗ hổng bảo mật, đảm bảo an toàn cho thiết bị của bạn.
+
 ![](http://file.talaweb.com/u1025449/home/A%20Th%E1%BB%A7%20thu%E1%BA%ADt%20internet/b%E1%BB%99-ph%C3%A1t-wifi-tp-link-archer-c7.jpg)
 
 Vậy là trên đây tôi đã đưa ra cho bạn 4 bộ phát wifi tốt nhất dành cho gia đình. Chắc đến đây bạn đã lựa chọn được bộ phát wifi phù hợp với nhu cầu của mình rồi chứ.
